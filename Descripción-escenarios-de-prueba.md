@@ -18,9 +18,9 @@
 - **Descripción**: Seleccionar un post existente, editar su contenido y cambiar o actualizar sus tags.
 - **Funcionalidades involucradas**: Modificar post, Editar tags.
 
-### Escenario 5: Editar un Post y Luego Crear un Tag Basado en el Contenido Actualizado
-- **Descripción**: Editar un post y luego crear un nuevo tag que refleje las actualizaciones.
-- **Funcionalidades involucradas**: Modificar post, Crear un tag.
+### Escenario 5: Eliminar un Tag y Verificar en Post
+- **Descripción**: Eliminar un tag de un post existente y verificar que el cambio se refleje correctamente en el post.
+- **Funcionalidades involucradas**: Eliminar tag, Verificar en post.
 
 ### Escenario 6: Crear un Post, Publicarlo y Luego Editarlo Múltiples Veces
 - **Descripción**: Crear y publicar un post, y luego volver a él para hacer múltiples rondas de ediciones.
@@ -66,9 +66,9 @@
 - **Descripción**: Seleccionar una página estática existente, editar su contenido y actualizarla.
 - **Funcionalidades involucradas**: Modificar página.
 
-### Escenario 17: Editar una Página y Luego Crear un Tag Basado en el Contenido Actualizado
-- **Descripción**: Editar una página y luego crear un nuevo tag que refleje las actualizaciones.
-- **Funcionalidades involucradas**: Modificar página, Crear un tag.
+### Escenario 17: Eliminar Tag y Verificar en Página
+- **Descripción**: Eliminar un tag de una página y verificar que el cambio se refleje correctamente en la página.
+- **Funcionalidades involucradas**: Eliminar tag, Verificar en página.
 
 ## Gestión de Miembros
 
