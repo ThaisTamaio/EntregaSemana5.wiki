@@ -50,25 +50,25 @@
 - **Descripción**: Crear una página estática, como "Contacto", añadir contenido relevante y publicarla.
 - **Funcionalidades involucradas**: Crear una página.
 
-### Escenario 13: Editar una Página y Cambiar sus Tags
+### Escenario 13: Crear una Página y Asignar Tags
+- **Descripción**: Crear una nueva página y asignarle varios tags relevantes.
+- **Funcionalidades involucradas**: Crear una página, Crear un tag.
+
+### Escenario 14: Editar una Página y Cambiar sus Tags
 - **Descripción**: Seleccionar una página existente, editar su contenido y cambiar o actualizar sus tags.
 - **Funcionalidades involucradas**: Modificar página, Editar tags.
 
-### Escenario 14: Crear Varias Páginas Estáticas
+### Escenario 15: Crear Varias Páginas Estáticas
 - **Descripción**: Crear múltiples páginas estáticas, como "Acerca de Nosotros", "Servicios" y "Política de Privacidad".
 - **Funcionalidades involucradas**: Crear múltiples páginas.
 
-### Escenario 15: Modificar una Página Estática
+### Escenario 16: Modificar una Página Estática
 - **Descripción**: Seleccionar una página estática existente, editar su contenido y actualizarla.
 - **Funcionalidades involucradas**: Modificar página.
 
-### Escenario 16: Editar una Página y Luego Crear un Tag Basado en el Contenido Actualizado
+### Escenario 17: Editar una Página y Luego Crear un Tag Basado en el Contenido Actualizado
 - **Descripción**: Editar una página y luego crear un nuevo tag que refleje las actualizaciones.
 - **Funcionalidades involucradas**: Modificar página, Crear un tag.
-
-### Escenario 17: Crear una Página y Asignar Tags
-- **Descripción**: Crear una nueva página y asignarle varios tags relevantes.
-- **Funcionalidades involucradas**: Crear una página, Crear un tag.
 
 ## Gestión de Miembros
 
