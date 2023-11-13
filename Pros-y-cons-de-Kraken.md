@@ -18,7 +18,7 @@ Esto dificulta de sobremanera la adopción de la herramienta al no existir un re
 
 3. **Escasa documentación**: Observamos durante el diseño de pruebas en Kraken que la documentación es escasa en cuanto al uso de la herramienta, teniéndose que inferir el uso de muchas funcionalidades de esta.
 
-4. **Curva de Aprendizaje**: A través de nuestra experiencia, identificamos que los usuarios necesitan invertir tiempo considerable en aprender a usar Cypress. Esta curva de aprendizaje puede ser especialmente desafiante para quienes son nuevos en las pruebas automatizadas.
+4. **Curva de Aprendizaje**: A través de nuestra experiencia, identificamos que los usuarios necesitan invertir tiempo considerable en aprender a usar Kraken, especialmente en cuanto a la escritura de los steps y la instalación y configuración de la herramienta. Esta curva de aprendizaje puede ser especialmente desafiante para quienes son nuevos en las pruebas automatizadas.
 
 ## Pros
 1. **Escritura sencilla de escenarios de prueba**: Una de las ventajas evidentes durante nuestras pruebas fue el uso de Gherkin por medio de Kraken, que facilita la escritura de los escenarios de prueba, siendo de gran ayuda para la depuración y análisis.
