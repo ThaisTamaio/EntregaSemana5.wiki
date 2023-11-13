@@ -72,13 +72,13 @@
 
 ## Gestión de Miembros
 
-### Escenario 18: Editar la Información de un Miembro y Cambiar el Estado de la Suscripción a la Newsletter
+### Escenario 18: Agregar un Miembro y Revisar su Información de Participación
+- **Descripción**: Agregar un nuevo miembro y luego verificar que la información de participación se actualice correctamente tras su interacción con las newsletters.
+- **Funcionalidades involucradas**: Agregar miembro, Verificar engagement
+
+### Escenario 19: Editar la Información de un Miembro y Cambiar el Estado de la Suscripción a la Newsletter
 - **Descripción**: Seleccionar un miembro existente, actualizar su información como nombre o correo electrónico, y cambiar su preferencia de suscripción a la newsletter.
 - **Funcionalidades involucradas**: Editar miembro, Gestionar suscripción a newsletters.
-
-### Escenario 19: Agregar un Miembro y Revisar su Información de Participación
-- **Descripción**: Agregar un nuevo miembro y luego verificar que la información de participación se actualice correctamente tras su interacción con las newsletters.
-- **Funcionalidades involucradas**: Agregar miembro, Verificar engagement.
 
 ### Escenario 20: Agregar Varios Miembros y Exportar su Lista
 - **Descripción**: Agregar varios miembros de prueba y utilizar la función de exportar para descargar un archivo con la lista de miembros, asegurándose de que todos los datos se exporten correctamente.
