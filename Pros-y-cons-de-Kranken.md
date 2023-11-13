@@ -1,1 +1,0 @@
-Pros y cons pendientes
