@@ -16,7 +16,7 @@ Este documento detalla los pros y contras de usar Kraken, basados en la experien
 
 Esto dificulta de sobremanera la adopción de la herramienta al no existir un recurso centralizado que defina el proceso estándar de instalación y configuración de Kraken.
 
-3. **Escasa documentación**: Observamos durante el diseño de pruebas en Kraken que la documentación es escasa
+3. **Escasa documentación**: Observamos durante el diseño de pruebas en Kraken que la documentación es escasa en cuanto al uso de la herramienta, teniéndose que inferir el uso de muchas funcionalidades de esta.
 
 4. **Curva de Aprendizaje**: A través de nuestra experiencia, identificamos que los usuarios necesitan invertir tiempo considerable en aprender a usar Cypress. Esta curva de aprendizaje puede ser especialmente desafiante para quienes son nuevos en las pruebas automatizadas.
 
