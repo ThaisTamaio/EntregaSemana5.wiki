@@ -4,3 +4,4 @@
 * [Descripción escenarios de prueba](https://github.com/ThaisTamaio/EntregaSemana5/wiki/Descripción-escenarios-de-prueba)
 * [Pros y cons de Kraken](https://github.com/ThaisTamaio/EntregaSemana5/wiki/Pros-y-cons-de-Kraken)
 * [Pros y cons de Cypress](https://github.com/ThaisTamaio/EntregaSemana5/wiki/Pros-y-cons-de-Cypress)
+* [Pros y cons de BackstopJS](https://github.com/ThaisTamaio/EntregaSemana5/wiki/Pros-y-cons-de-BackstopJS)
