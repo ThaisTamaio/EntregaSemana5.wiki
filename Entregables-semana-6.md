@@ -1,1 +1,2 @@
-a
+* [Pros y cons de BackstopJS](https://github.com/ThaisTamaio/EntregaSemana5/wiki/Pros-y-cons-de-BackstopJS)
+* [Pros y cons de ResembleJS](https://github.com/ThaisTamaio/EntregaSemana5/wiki/Pros-y-cons-de-ResembleJS)
