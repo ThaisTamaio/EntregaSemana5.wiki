@@ -3,6 +3,7 @@
 ## Introducción
 Este documento detalla los pros y contras de usar BackstopJS, basados en la experiencia adquirida al realizar 5 escenarios de prueba de regresión visual en la aplicación Ghost. Las pruebas de regresión visual consiste en ejecutar una misma suite de pruebas sobre dos versiones diferentes del aplicativo, donde el objetivo es asegurar que la calidad del sistema no empeora al realizar modificaciones sobre el mismo.
 
+
 ## Contras
 1. **Dificultad para ejecutar scripts de forma nativa**: Las pruebas se deben correr previamente y se debe organizar la información de las capturas de pantalla de tal forma que BackstopJS los pueda reconocer y realizar la comparación
 
