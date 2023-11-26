@@ -242,7 +242,7 @@
 - **Descripción**: Cambiar la información de contacto de un miembro a un formato inválido.
 - **Funcionalidades involucradas**: Edición de miembro, Validación de información de contacto.
 
-## Escenarios A-priori (API) con Kranken
+## Escenarios con generación de datos aleatorios - Kraken
 
 ### Escenario 61: Creación y Publicación de un Post
 - **Descripción**: Crear un post, agregar título, texto, imágenes y publicarlo.
