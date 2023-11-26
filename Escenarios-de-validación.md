@@ -82,7 +82,7 @@
 - **Descripción**: Agregar varios miembros de prueba y utilizar la función de exportar para descargar un archivo con la lista de miembros, asegurándose de que todos los datos se exporten correctamente.
 - **Funcionalidades involucradas**: Agregar miembros, Exportar lista de miembros.
 
-## Escenarios A-priori con Kranken
+## Escenarios A-priori (API) con Kranken
 
 ### Escenario 61: Creación y Publicación de un Post
 - **Descripción**: Crear un post, agregar título, texto, imágenes y publicarlo.
