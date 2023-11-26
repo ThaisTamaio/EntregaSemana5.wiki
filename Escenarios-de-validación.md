@@ -242,7 +242,7 @@
 - **Descripción**: Cambiar la información de contacto de un miembro a un formato inválido.
 - **Funcionalidades involucradas**: Edición de miembro, Validación de información de contacto.
 
-## Escenarios con generación de datos aleatorios - Kraken
+## Escenarios con generación de datos aleatorios (faker.js) - Kraken
 
 ### Escenario 61: Creación y Publicación de un Post
 - **Descripción**: Crear un post, agregar título, texto, imágenes y publicarlo.
@@ -323,3 +323,167 @@
 ### Escenario 80: Agregar Varios Miembros y Exportar su Lista
 - **Descripción**: Agregar varios miembros de prueba y utilizar la función de exportar para descargar un archivo con la lista de miembros, asegurándose de que todos los datos se exporten correctamente.
 - **Funcionalidades involucradas**: Agregar miembros, Exportar lista de miembros.
+
+## Escenarios con datos a priori - Kraken
+
+### Escenario 81:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 82:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 83:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 84:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 85:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 86:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 87:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 88:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 89:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 90:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 91:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 92:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 93:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 94:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 95:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 96:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 97:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 98:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 99:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 100:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 101:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 102:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 103:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 104:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 105:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 106:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 107:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 108:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 109:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 110:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 111:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 112:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 113:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 114:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 115:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 116:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+## Escenarios con generación dinámica de datos (API - Mockaroo) - Kraken
+
+### Escenario 117:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 118:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 119:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
+
+### Escenario 120:
+- **Descripción**: 
+- **Funcionalidades involucradas**: 
