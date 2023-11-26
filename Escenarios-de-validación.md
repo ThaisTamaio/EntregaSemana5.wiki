@@ -82,6 +82,166 @@
 - **Descripción**: Agregar varios miembros de prueba y utilizar la función de exportar para descargar un archivo con la lista de miembros, asegurándose de que todos los datos se exporten correctamente.
 - **Funcionalidades involucradas**: Agregar miembros, Exportar lista de miembros.
 
+### Escenario 21: Publicar un Post con Título Excesivamente Largo
+- **Descripción**: Intentar crear un post con un título que exceda el límite máximo de caracteres permitidos.
+- **Funcionalidades involucradas**: Creación de post, Validación de longitud de título.
+
+### Escenario 22: Creación de Post con Contenido Vacío
+- **Descripción**: Crear un post sin agregar contenido en el cuerpo del texto.
+- **Funcionalidades involucradas**: Creación de post, Validación de contenido.
+
+### Escenario 23: Uso de Tags No Permitidos en un Post
+- **Descripción**: Agregar tags que contengan caracteres especiales o que excedan la longitud máxima permitida.
+- **Funcionalidades involucradas**: Creación de post, Validación de tags.
+
+### Escenario 24: Agregar Video con URL Incorrecta
+- **Descripción**: Insertar un video usando una URL que no es válida o no está accesible.
+- **Funcionalidades involucradas**: Edición de post, Validación de multimedia.
+
+### Escenario 25: Programar Publicación con Fecha Pasada
+- **Descripción**: Programar un post para ser publicado en una fecha y hora que ya han pasado.
+- **Funcionalidades involucradas**: Programación de publicación de post, Validación de fecha.
+
+### Escenario 26: Editar Post para Eliminar Todo el Contenido
+- **Descripción**: Editar un post existente eliminando todo su contenido y título.
+- **Funcionalidades involucradas**: Edición de post, Validación de contenido.
+
+### Escenario 27: Crear Página Estática sin Título
+- **Descripción**: Intentar crear una página estática sin asignarle un título.
+- **Funcionalidades involucradas**: Creación de página estática, Validación de campos requeridos.
+
+### Escenario 28: Asignar Tags Incorrectos a una Página
+- **Descripción**: Agregar tags que no existen o son inválidos a una página.
+- **Funcionalidades involucradas**: Creación/edición de página, Validación de tags.
+
+### Escenario 29: Eliminar Contenido de Página y Guardar
+- **Descripción**: Editar una página existente y eliminar todo su contenido antes de guardar.
+- **Funcionalidades involucradas**: Edición de página, Validación de contenido.
+
+### Escenario 30: Agregar un Miembro con Correo Electrónico Inválido
+- **Descripción**: Intentar agregar un nuevo miembro utilizando un formato de correo electrónico no válido.
+- **Funcionalidades involucradas**: Agregar miembro, Validación de correo electrónico.
+
+### Escenario 31: Cambiar Estado de Suscripción de un Miembro a Opción Inexistente
+- **Descripción**: Intentar cambiar la preferencia de suscripción a la newsletter a una opción que no esté disponible.
+- **Funcionalidades involucradas**: Edición de miembro, Gestión de suscripciones.
+
+### Escenario 32: Exportar Lista de Miembros con Filtros Incorrectos
+- **Descripción**: Utilizar filtros de búsqueda inválidos o incompatibles al exportar la lista de miembros.
+- **Funcionalidades involucradas**: Exportación de lista de miembros, Validación de filtros.
+
+### Escenario 33: Modificar Página Estática con URL Inválida
+- **Descripción**: Cambiar la URL de una página a un formato que no sea válido.
+- **Funcionalidades involucradas**: Edición de página, Validación de URL.
+
+### Escenario 34: Crear Post con Tags Repetidos
+- **Descripción**: Asignar múltiples veces el mismo tag a un post durante su creación.
+- **Funcionalidades involucradas**: Creación de post, Gestión de tags.
+
+### Escenario 35: Publicar Post con Enlaces Rotos
+- **Descripción**: Incluir enlaces que no funcionan o llevan a páginas de error en el cuerpo del post.
+- **Funcionalidades involucradas**: Creación de post, Validación de enlaces.
+
+### Escenario 36: Crear Página Estática con Imágenes de Tamaño Excesivo
+- **Descripción**: Intentar agregar imágenes muy grandes en una página estática.
+- **Funcionalidades involucradas**: Creación/edición de página, Gestión de multimedia.
+
+### Escenario 37: Uso de Caracteres Especiales en Títulos de Posts
+- **Descripción**: Crear un post cuyo título contenga caracteres especiales no permitidos.
+- **Funcionalidades involucradas**: Creación de post, Validación de título.
+
+### Escenario 38: Introducir HTML o Scripts en el Contenido del Post
+- **Descripción**: Incluir código HTML o scripts en el cuerpo de un post para probar la seguridad del sistema.
+- **Funcionalidades involucradas**: Creación/edición de post, Validación de seguridad en contenido.
+
+### Escenario 39: Editar Miembro y Asignar Rol Inexistente
+- **Descripción**: Cambiar el rol de un miembro a una opción que no exista en el sistema.
+- **Funcionalidades involucradas**: Edición de miembro, Gestión de roles.
+
+### Escenario 40: Crear un Post y Utilizar Caracteres no Convencionales en el Contenido
+- **Descripción**: Crear un post e incluir en su contenido caracteres no convencionales o poco comunes.
+- **Funcionalidades involucradas**: Creación de post, Gestión de contenido.
+
+### Escenario 41: Crear un Post con Contenido no Soportado por el Editor
+- **Descripción**: Intentar crear un post utilizando contenido o formatos no soportados por el editor de texto de Ghost.
+- **Funcionalidades involucradas**: Creación de post, Validación de formato de contenido.
+
+### Escenario 42: Asignación de Tags Largos a un Post
+- **Descripción**: Crear un post y asignarle tags con una longitud cercana o igual al límite máximo permitido.
+- **Funcionalidades involucradas**: Creación de post, Asignación de tags, Validación de longitud de tags.
+
+### Escenario 43: Crear Post con URL Externas no Válidas
+- **Descripción**: Incluir URLs externas no válidas o inaccesibles en el cuerpo de un post.
+- **Funcionalidades involucradas**: Creación de post, Validación de enlaces externos.
+
+### Escenario 44: Crear Página Estática con Título Demasiado Largo
+- **Descripción**: Intentar crear una página estática con un título que exceda el límite de caracteres permitido.
+- **Funcionalidades involucradas**: Creación de página estática, Validación de longitud de título.
+
+### Escenario 45: Agregar Tags Irrelevantes a un Post
+- **Descripción**: Asignar a un post tags que no están relacionados con su contenido.
+- **Funcionalidades involucradas**: Creación de post, Asignación de tags.
+
+### Escenario 46: Crear un Post con Contenido que Exceda el Límite Máximo
+- **Descripción**: Crear un post con un cuerpo de texto que exceda el límite de caracteres o palabras establecido por el sistema.
+- **Funcionalidades involucradas**: Creación de post, Validación de longitud de contenido.
+
+### Escenario 47: Programar Publicación para Fecha Inexistente
+- **Descripción**: Intentar programar la publicación de un post para una fecha inexistente.
+- **Funcionalidades involucradas**: Programación de publicación de post, Validación de fecha.
+
+### Escenario 48: Editar Página y Eliminar su Título
+- **Descripción**: Editar una página existente eliminando su título.
+- **Funcionalidades involucradas**: Edición de página, Validación de campos requeridos.
+
+### Escenario 49: Crear Post con Uso Excesivo de Negritas o Itálicas
+- **Descripción**: Crear un post utilizando un uso excesivo de formatos como negritas o itálicas en todo el contenido.
+- **Funcionalidades involucradas**: Creación de post, Formateo de texto.
+
+### Escenario 50: Exportar Lista de Miembros Sin Ningún Miembro Presente
+- **Descripción**: Intentar exportar la lista de miembros cuando no hay miembros registrados.
+- **Funcionalidades involucradas**: Exportación de lista de miembros, Validación de datos para exportación.
+
+### Escenario 51: Cambio Masivo de Tags en Múltiples Posts
+- **Descripción**: Seleccionar varios posts y cambiar o eliminar sus tags de forma masiva.
+- **Funcionalidades involucradas**: Edición masiva de posts, Gestión de tags.
+
+### Escenario 52: Crear un Post y Asignar un Tag No Existente
+- **Descripción**: Intentar asignar a un post un tag que no ha sido creado previamente en el sistema.
+- **Funcionalidades involucradas**: Creación de post, Asignación y validación de tags.
+
+### Escenario 53: Incluir Caracteres Especiales en URLs de Páginas Estáticas
+- **Descripción**: Crear o editar una página estática incluyendo caracteres especiales en su URL.
+- **Funcionalidades involucradas**: Creación/edición de página, Validación de URL.
+
+### Escenario 54: Publicar Post con Títulos de Sección Repetidos
+- **Descripción**: Crear un post que contenga múltiples secciones con el mismo título.
+- **Funcionalidades involucradas**: Creación de post, Organización de contenido.
+
+### Escenario 55: Crear Post con Referencias Cruzadas Inexistentes
+- **Descripción**: Incluir en un post referencias cruzadas a otros posts o páginas que no existen.
+- **Funcionalidades involucradas**: Creación de post, Gestión de enlaces internos.
+
+### Escenario 56: Editar un Post y Cambiar su URL Slug a una Ya Existente
+- **Descripción**: Editar la URL (slug) de un post para que coincida con la URL de otro post existente.
+- **Funcionalidades involucradas**: Edición de post, Gestión de URL slug.
+
+### Escenario 57: Crear un Post y Agregar Enlaces Internos Rotos
+- **Descripción**: Incluir enlaces internos en un post que no conducen a ninguna página o recurso válido dentro del sitio.
+- **Funcionalidades involucradas**: Creación de post, Validación de enlaces internos.
+
+### Escenario 58: Programar Publicación de Post en Fecha con Formato Incorrecto
+- **Descripción**: Intentar programar un post ingresando la fecha de publicación en un formato no reconocido por el sistema.
+- **Funcionalidades involucradas**: Programación de publicación de post, Validación de formato de fecha.
+
+### Escenario 59: Crear Página Estática con Contenido Excesivamente Largo
+- **Descripción**: Intentar crear una página estática cuyo contenido exceda los límites establecidos por el sistema.
+- **Funcionalidades involucradas**: Creación de página estática, Validación de longitud de contenido.
+
+### Escenario 60: Editar Miembro y Asignarle Información de Contacto Inválida
+- **Descripción**: Cambiar la información de contacto de un miembro a un formato inválido.
+- **Funcionalidades involucradas**: Edición de miembro, Validación de información de contacto.
+
 ## Escenarios A-priori (API) con Kranken
 
 ### Escenario 61: Creación y Publicación de un Post
