@@ -94,9 +94,9 @@
 - **Descripción**: Agregar tags que contengan caracteres especiales o que excedan la longitud máxima permitida.
 - **Funcionalidades involucradas**: Creación de post, Validación de tags.
 
-### Escenario 24: Agregar Video con URL Incorrecta
-- **Descripción**: Insertar un video usando una URL que no es válida o no está accesible.
-- **Funcionalidades involucradas**: Edición de post, Validación de multimedia.
+### Escenario 24: Verificar Agregado de Miembro en Dashboard
+- **Descripción**: Agregar un nuevo miembro y verificar que su adición se refleje correctamente en el dashboard de Ghost.
+- **Funcionalidades involucradas**: Agregar miembro, Visualización en dashboard.
 
 ### Escenario 25: Programar Publicación con Fecha Pasada
 - **Descripción**: Programar un post para ser publicado en una fecha y hora que ya han pasado.
@@ -122,13 +122,13 @@
 - **Descripción**: Intentar agregar un nuevo miembro utilizando un formato de correo electrónico no válido.
 - **Funcionalidades involucradas**: Agregar miembro, Validación de correo electrónico.
 
-### Escenario 31: Cambiar Estado de Suscripción de un Miembro a Opción Inexistente
-- **Descripción**: Intentar cambiar la preferencia de suscripción a la newsletter a una opción que no esté disponible.
-- **Funcionalidades involucradas**: Edición de miembro, Gestión de suscripciones.
+### Escenario 31: Crear un Post con Excerpt Normal
+- **Descripción**: Crear un post incluyendo un excerpt (resumen) de longitud normal y verificar su correcta visualización.
+- **Funcionalidades involucradas**: Creación de post, Gestión de excerpt.
 
-### Escenario 32: Exportar Lista de Miembros con Filtros Incorrectos
-- **Descripción**: Utilizar filtros de búsqueda inválidos o incompatibles al exportar la lista de miembros.
-- **Funcionalidades involucradas**: Exportación de lista de miembros, Validación de filtros.
+### Escenario 32: Crear un Post con Excerpt Muy Largo
+- **Descripción**: Intentar crear un post con un excerpt que exceda la longitud máxima permitida y verificar cómo lo maneja el sistema.
+- **Funcionalidades involucradas**: Creación de post, Validación de longitud de excerpt.
 
 ### Escenario 33: Modificar Página Estática con URL Inválida
 - **Descripción**: Cambiar la URL de una página a un formato que no sea válido.
@@ -142,9 +142,9 @@
 - **Descripción**: Incluir enlaces que no funcionan o llevan a páginas de error en el cuerpo del post.
 - **Funcionalidades involucradas**: Creación de post, Validación de enlaces.
 
-### Escenario 36: Crear Página Estática con Imágenes de Tamaño Excesivo
-- **Descripción**: Intentar agregar imágenes muy grandes en una página estática.
-- **Funcionalidades involucradas**: Creación/edición de página, Gestión de multimedia.
+### Escenario 36: Crear un Post con Code Injection Válido
+- **Descripción**: Crear un post incluyendo un script o código válido en la sección de "Code Injection" y verificar su funcionamiento.
+- **Funcionalidades involucradas**: Creación de post, Inyección de código.
 
 ### Escenario 37: Uso de Caracteres Especiales en Títulos de Posts
 - **Descripción**: Crear un post cuyo título contenga caracteres especiales no permitidos.
@@ -154,17 +154,17 @@
 - **Descripción**: Incluir código HTML o scripts en el cuerpo de un post para probar la seguridad del sistema.
 - **Funcionalidades involucradas**: Creación/edición de post, Validación de seguridad en contenido.
 
-### Escenario 39: Editar Miembro y Asignar Rol Inexistente
-- **Descripción**: Cambiar el rol de un miembro a una opción que no exista en el sistema.
-- **Funcionalidades involucradas**: Edición de miembro, Gestión de roles.
+### Escenario 39: Crear un Post con Code Injection Inválido
+- **Descripción**: Intentar crear un post agregando un script o código inválido en la sección de "Code Injection" y verificar cómo el sistema responde.
+- **Funcionalidades involucradas**: Creación de post, Validación de inyección de código.
 
 ### Escenario 40: Crear un Post y Utilizar Caracteres no Convencionales en el Contenido
 - **Descripción**: Crear un post e incluir en su contenido caracteres no convencionales o poco comunes.
 - **Funcionalidades involucradas**: Creación de post, Gestión de contenido.
 
-### Escenario 41: Crear un Post con Contenido no Soportado por el Editor
-- **Descripción**: Intentar crear un post utilizando contenido o formatos no soportados por el editor de texto de Ghost.
-- **Funcionalidades involucradas**: Creación de post, Validación de formato de contenido.
+### Escenario 41: Crear una Página con Excerpt Normal
+- **Descripción**: Crear una página estática incluyendo un excerpt de longitud normal y verificar su correcta visualización.
+- **Funcionalidades involucradas**: Creación de página estática, Gestión de excerpt.
 
 ### Escenario 42: Asignación de Tags Largos a un Post
 - **Descripción**: Crear un post y asignarle tags con una longitud cercana o igual al límite máximo permitido.
@@ -178,9 +178,9 @@
 - **Descripción**: Intentar crear una página estática con un título que exceda el límite de caracteres permitido.
 - **Funcionalidades involucradas**: Creación de página estática, Validación de longitud de título.
 
-### Escenario 45: Agregar Tags Irrelevantes a un Post
-- **Descripción**: Asignar a un post tags que no están relacionados con su contenido.
-- **Funcionalidades involucradas**: Creación de post, Asignación de tags.
+### Escenario 45: Crear una Página con Excerpt Muy Largo
+- **Descripción**: Intentar crear una página estática con un excerpt que exceda la longitud máxima permitida y verificar cómo lo maneja el sistema.
+- **Funcionalidades involucradas**: Creación de página estática, Validación de longitud de excerpt.
 
 ### Escenario 46: Crear un Post con Contenido que Exceda el Límite Máximo
 - **Descripción**: Crear un post con un cuerpo de texto que exceda el límite de caracteres o palabras establecido por el sistema.
@@ -190,9 +190,9 @@
 - **Descripción**: Intentar programar la publicación de un post para una fecha inexistente.
 - **Funcionalidades involucradas**: Programación de publicación de post, Validación de fecha.
 
-### Escenario 48: Editar Página y Eliminar su Título
-- **Descripción**: Editar una página existente eliminando su título.
-- **Funcionalidades involucradas**: Edición de página, Validación de campos requeridos.
+### Escenario 48: Crear una Página con Code Injection Válido
+- **Descripción**: Crear una página estática incluyendo un script o código válido en la sección de "Code Injection" y verificar su funcionamiento.
+- **Funcionalidades involucradas**: Creación de página estática, Inyección de código.
 
 ### Escenario 49: Crear Post con Uso Excesivo de Negritas o Itálicas
 - **Descripción**: Crear un post utilizando un uso excesivo de formatos como negritas o itálicas en todo el contenido.
@@ -218,9 +218,9 @@
 - **Descripción**: Crear un post que contenga múltiples secciones con el mismo título.
 - **Funcionalidades involucradas**: Creación de post, Organización de contenido.
 
-### Escenario 55: Crear Post con Referencias Cruzadas Inexistentes
-- **Descripción**: Incluir en un post referencias cruzadas a otros posts o páginas que no existen.
-- **Funcionalidades involucradas**: Creación de post, Gestión de enlaces internos.
+### Escenario 55: Crear una Página con Code Injection Inválido
+- **Descripción**: Intentar crear una página estática agregando un script o código inválido en la sección de "Code Injection" y verificar cómo el sistema responde.
+- **Funcionalidades involucradas**: Creación de página estática, Validación de inyección de código.
 
 ### Escenario 56: Editar un Post y Cambiar su URL Slug a una Ya Existente
 - **Descripción**: Editar la URL (slug) de un post para que coincida con la URL de otro post existente.
