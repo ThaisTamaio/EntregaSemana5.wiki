@@ -488,14 +488,13 @@ Los escenarios 110 a 113 se enfocan en validar el comportamiento de la aplicaci�
 - **Descripción**: Se quiere verificar que exista y se pueda interactuar con el botón de exportar los datos recolectados de los miembros.
 - **Funcionalidades involucradas**: Abrir Settings globales, Exportar analítica
 
-### Escenario 117: Cambiar el idioma de publicaciones
-- **Descripción**: Se quiere cambiar el idioma utilizado en _Ghost_.
+### Escenario 117: Cambiar el idioma de publicaciones a español
+- **Descripción**: Se quiere cambiar el idioma utilizado en _Ghost_ a español.
 - **Funcionalidades involucradas**: Abrir Settings globales, Cambiar Idioma
 
-### Escenario 118: Cambiar la descripción de la aplicación
-- **Descripción**: Se quiere cambiar la descripción de la aplicación procurando utilizar palabras muy largas.
-- **Funcionalidades involucradas**: Abrir Settings globales, Cambiar descripción de aplicación
-
+### Escenario 118: Cambiar el idioma de publicaciones a una entrada inválida
+- **Descripción**: Se quiere cambiar el idioma utilizado en _Ghost_ a una entrada inválida.
+- **Funcionalidades involucradas**: Abrir Settings globales, Cambiar Idioma
 
 ## Escenarios con generación dinámica de datos (API - Mockaroo) - Kraken
 
