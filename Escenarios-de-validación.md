@@ -326,57 +326,65 @@
 
 ## Escenarios con datos a priori - Kraken
 
-### Escenario 81:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+Los escenarios 81 a 85 se enfocan en validar la visualización de los diferentes mensajes de error cuando se intenta agregar un miembro con datos inválidos en sus diferentes campos. Cada escenario genera un diferente mensaje de error, por lo tanto se consideran escenarios independientes y únicos.
 
-### Escenario 82:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 81: Agregar un miembro con un email ya registrado
+- **Descripción**: Agregar un miembro utilizando un email ya registrado, este email ya registrado es tomado de un miembro creado en un escenario anterior.
+- **Funcionalidades involucradas**: Agregar miembro, validación de email de miembro.
 
-### Escenario 83:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 82: Agregar un miembro sin email
+- **Descripción**: Agregar un miembro con el campo de email en blanco.
+- **Funcionalidades involucradas**: Agregar miembro, validación de email de miembro.
 
-### Escenario 84:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 83: Agregar un miembro con un email inválido
+- **Descripción**: Agregar un miembro con un email inválido, tal como _email-invalido-com_ por ejemplo.
+- **Funcionalidades involucradas**: Agregar miembro, validación de email de miembro.
 
-### Escenario 85:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 84: Agregar miembro con nombre inválido
+- **Descripción**: Agregar un miembro con un nombre que excede el límite de caracteres. 
+- **Funcionalidades involucradas**: Agregar miembro, validación de nombre de miembro.
 
-### Escenario 86:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 85: Agregar miembro con nota inválida
+- **Descripción**: Agregar un miembro con una nota que excede el límite de caracteres. 
+- **Funcionalidades involucradas**: Agregar miembro, validación de nota de miembro.
 
-### Escenario 87:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+Los escenarios 86 a 88 se enfocan en validar la visualización de los diferentes mensajes de error cuando se intenta ingresar a la aplicación bajo pruebas _Ghost_ con datos inválidos en sus diferentes campos. Cada escenario genera un diferente mensaje de error, por lo tanto se consideran escenarios independientes y únicos.
 
-### Escenario 88:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 86: Iniciar sesión sin ingresar información
+- **Descripción**: Iniciar sesión en _Ghost_ dejando los campos de email y contraseña vacíos.
+- **Funcionalidades involucradas**: Iniciar sesión, validación de email y contraseña.
 
-### Escenario 89:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 87: Iniciar sesión con un email válido pero contraseña inválida
+- **Descripción**: Iniciar sesión en _Ghost_ con una contraseña inválida.
+- **Funcionalidades involucradas**: Iniciar sesión, validación de contraseña.
 
-### Escenario 90:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 88: Iniciar sesión con un email inválido
+- **Descripción**: Iniciar sesión en _Ghost_ con un email no registrado.
+- **Funcionalidades involucradas**: Iniciar sesión, validación de email.
 
-### Escenario 91:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+Los escenarios 89 a 93 se enfocan en validar la visualización de los diferentes mensajes de error cuando se intenta agregar un tag con datos inválidos en sus diferentes campos. Cada escenario genera un diferente mensaje de error, por lo tanto se consideran escenarios independientes y únicos.
 
-### Escenario 92:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 89: Crear un tag con un nombre inválido
+- **Descripción**: Crear un tag con un nombre que excede el límite de 255 caracteres. 
+- **Funcionalidades involucradas**: Crear tag, validación de nombre por límite máximo de caracteres.
 
-### Escenario 93:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 90: Crear un tag con campos vacíos
+- **Descripción**: Se intenta crear un tag con campos vacíos, estos campos son nombre, slug, descripción y color.
+- **Funcionalidades involucradas**: Crear tag, validación de nombre por límite mínimo de caracteres.
+
+### Escenario 91: Crear un tag un formato hexadecimal inválido
+- **Descripción**: Crear un tag con un color en formato hexadecimal inválido tal como _ZZZZZZ_ para verificar una lectura adecuada de este formato.
+- **Funcionalidades involucradas**: Crear tag, validación de color.
+
+### Escenario 92: Crear un tag probando el campo slug cuando se excede el número máximo de caracteres
+- **Descripción**: Crear un tag cuyo slug excede el número máximo de caracteres al crearse la URL que es 191 ya que debe coincidir con el límite máximo de caracteres en el nombre ya que el slug se deriva del nombre.
+- **Funcionalidades involucradas**: Crear tag, validación de slug (URL).
+
+### Escenario 93: Crear un tag probando el límite máximo de caracteres en la descripción
+- **Descripción**: Crear un tag cuya descripción excede 500 caracteres como límite máximo
+- **Funcionalidades involucradas**: Crear tag, validación de descripción.
+
+Los escenarios 94 a 97 se enfocan en validar la visualización de los diferentes mensajes de error cuando se intenta agregar un post con datos inválidos en sus diferentes campos. Cada escenario genera un diferente mensaje de error, por lo tanto se consideran escenarios independientes y únicos.
 
 ### Escenario 94:
 - **Descripción**: 
@@ -394,6 +402,8 @@
 - **Descripción**: 
 - **Funcionalidades involucradas**: 
 
+Los escenarios 98 a 100 se enfocan en validar el comportamiento de la aplicación cuando se intenta agregar un post probando los límites de caracteres en los campos de título y contenido. Cada escenario prueba una sección diferente de la creación de un post, utilizando diferentes tipos de datos inválidos. Por esto se consideran escenarios diferentes.
+
 ### Escenario 98:
 - **Descripción**: 
 - **Funcionalidades involucradas**: 
@@ -405,6 +415,8 @@
 ### Escenario 100:
 - **Descripción**: 
 - **Funcionalidades involucradas**: 
+
+Los escenarios 101 a 103 se enfocan en la creación de un _post_ con diferentes tipos de datos inválidos en la sección _Settings_. Cada escenario genera un diferente mensaje de error, por lo tanto se consideran escenarios independientes y únicos.
 
 ### Escenario 101:
 - **Descripción**: 
@@ -418,6 +430,8 @@
 - **Descripción**: 
 - **Funcionalidades involucradas**: 
 
+Los escenarios 104 a 106 se enfocan en la creación de una página (_page_) con diferentes tipos de datos inválidos en la sección _Settings_. Cada escenario genera un diferente mensaje de error, por lo tanto se consideran escenarios independientes y únicos. Aunque los settings son similares para los posts y las páginas, la creación de post y la creación de una página son funcionalidades diferentes por lo tanto estos escenarios son diferentes.
+
 ### Escenario 104:
 - **Descripción**: 
 - **Funcionalidades involucradas**: 
@@ -430,6 +444,8 @@
 - **Descripción**: 
 - **Funcionalidades involucradas**: 
 
+Los escenarios 107 a 110 se enfocan en validar la visualización de los diferentes mensajes de error cuando se intenta agregar un post con datos inválidos en sus diferentes campos. Cada escenario genera un diferente mensaje de error, por lo tanto se consideran escenarios independientes y únicos.
+
 ### Escenario 107:
 - **Descripción**: 
 - **Funcionalidades involucradas**: 
@@ -441,6 +457,8 @@
 ### Escenario 109:
 - **Descripción**: 
 - **Funcionalidades involucradas**: 
+
+Los escenarios 110 a 113 se enfocan en validar el comportamiento de la aplicación cuando se intenta agregar una página probando los límites de caracteres en los campos de título y contenido. Cada escenario prueba una sección diferente de la creación de un página, utilizando diferentes tipos de datos inválidos. Por esto se consideran escenarios diferentes.
 
 ### Escenario 110:
 - **Descripción**: 
@@ -458,6 +476,10 @@
 - **Descripción**: 
 - **Funcionalidades involucradas**: 
 
+## Escenarios con generación dinámica de datos (API - Mockaroo) - Kraken
+
+Escenarios por definir...
+
 ### Escenario 114:
 - **Descripción**: 
 - **Funcionalidades involucradas**: 
@@ -469,8 +491,6 @@
 ### Escenario 116:
 - **Descripción**: 
 - **Funcionalidades involucradas**: 
-
-## Escenarios con generación dinámica de datos (API - Mockaroo) - Kraken
 
 ### Escenario 117:
 - **Descripción**: 
