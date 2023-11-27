@@ -1,36 +1,48 @@
-## Estrategia de datos a priori
+# Estrategias de Pruebas Automatizadas en Kraken y Cypress
 
-Para la estrategia de generación de datos a priori diseñamos y construimos un conjunto de datos con los cuales alimentar nuestras pruebas automatizadas con Kraken. Para crear este conjunto de datos identificamos varios tipos de datos inválidos para cada uno de los campos de texto, teniendo en cuenta: 
+Este documento describe las estrategias de pruebas automatizadas implementadas para la plataforma Ghost, utilizando las herramientas Kraken y Cypress. Se enfoca en garantizar la funcionalidad y usabilidad a través de tres enfoques principales: datos a priori, datos pseudoaleatorios generados dinámicamente y escenarios aleatorios.
 
-1. Limites de los campos de texto, 
-2. tipos de datos de entrada, 
-3. formato de los datos de entrada,
-4. campos vacíos y caracteres especiales. 
+## 1. Estrategia de Datos a Priori
 
-Posteriormente construimos los escenarios de prueba de tipo `Scenario Outline` y los alimentamos con la base de datos construida previamente, ingresando estos datos como _Examples_ en cada archivo `.feature` y validamos los resultados obtenidos de cada uno de ellos para finalmente reportar las incidencias encontradas.
+### Objetivo
+Construir un conjunto de datos para alimentar pruebas automatizadas con Kraken, considerando:
 
-## Estrategia de datos pseudoaleatorios generados dinámicamente (API)
+- Límites de los campos de texto.
+- Tipos y formatos de datos de entrada.
+- Campos vacíos y caracteres especiales.
 
-### Kraken
+### Implementación
+- Identificación de tipos de datos inválidos para cada campo.
+- Construcción de escenarios de prueba `Scenario Outline`.
+- Uso de datos como _Examples_ en archivos `.feature`.
+- Validación de resultados y reporte de incidencias.
 
-Se utiliza la API de Mockaroo para integrar esta herramienta de generación de datos con Kraken. Se utiliza únicamente en los escenarios 119 y 120 por la complejidad que representó el integrar Mockaroo con Kraken.
+## 2. Estrategia de Datos Pseudoaleatorios Generados Dinámicamente
 
-Dentro de `step.js` se creó una función denominada `getContent()` la cual hace un pull de datos a través de la API generada en [la sección de Mock APIs](https://mockaroo.com/apis/new).
+### Herramienta: Kraken con API de Mockaroo
 
-## Estrategia de datos aleatorios (faker.js)
+- Uso limitado a escenarios 119 y 120 debido a la complejidad de integración.
+- Función `getContent()` en `step.js` para extraer datos mediante la API de Mockaroo, disponible en [Mock APIs](https://mockaroo.com/apis/new).
 
-### Kraken
+## 3. Estrategia de Datos Aleatorios
 
-Para la estrategia de datos aleatorios en Kraken se utilizó la librería `faker.js` la cual utilizamos a través de los escenarios 61 a 80 para la inserción de datos en los diferentes elementos de entrada de información.
+### Herramienta: Kraken con faker.js
 
-En el archivo `step.js` ubicado en `Kraken/features/web/step_definitions/` se puede evidenciar el uso amplio que se da de la librería `faker`. A continuación se da un ejemplo de los métodos utilizados según el tipo de información requerida.
+- Aplicación de `faker.js` en escenarios 61 a 80 para inserción de datos variados.
+- Amplio uso de `faker.js` en `Kraken/features/web/step_definitions/step.js`.
+- Ejemplos de métodos de `faker.js` para diferentes tipos de datos.
+- Garantía de variedad y realismo en la información ingresada.
 
-* Para la generación de títulos: `faker.lorem.lines(1)`
-* Para la generación de párrafos: `faker.lorem.paragraphs()`
-* Para la generación de nombres de miembros: `faker.person.fullName()`
-* Para la generación de email de miembros: `faker.internet.email()`
-* Para la generación de notas de miembros y descripción de tags: `faker.lorem.sentence(10)`
-* Para la generación de código de color: `faker.animal.bird()`
-* Para la generación de nombres de tags: `faker.string.numeric(6)`
+## 4. Estrategias de Pruebas End-to-End (E2E) en Ghost con Cypress
 
-De esta forma garantizamos variedad y relativa cercanía a datos reales para la información ingresada dentro de la aplicación bajo pruebas. Esta estrategia de generación de datos se caracteriza por su facilidad de integración con la herramienta Kraken ya que la intervención por parte del tester es reducida al mínimo luego de defiinirse los métodos en el archivo `step.js`.
+### Enfoque en Validación de Funcionalidad y Usabilidad
+
+- Pruebas centradas en flujos críticos del usuario.
+- Uso de pool de datos online y (pseudo) aleatorio dinámico.
+
+### Escenario Aleatorio con Faker
+
+- Generación de contenido único para posts y páginas.
+- Simulación de comportamiento del usuario con datos diversos.
+- Pruebas de límites y casos extremos.
+- Cobertura amplia de casos de uso y detección de problemas ocultos.
