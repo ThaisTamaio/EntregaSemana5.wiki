@@ -386,7 +386,7 @@ Los escenarios 89 a 93 se enfocan en validar la visualización de los diferentes
 
 Los escenarios 94 a 97 se enfocan en validar la visualización de los diferentes mensajes de error cuando se intenta agregar un post con datos inválidos en sus diferentes campos. Cada escenario genera un diferente mensaje de error, por lo tanto se consideran escenarios independientes y únicos.
 
-### Escenario 94:
+### Escenario 94: 
 - **Descripción**: 
 - **Funcionalidades involucradas**: 
 
@@ -418,31 +418,31 @@ Los escenarios 98 a 100 se enfocan en validar el comportamiento de la aplicació
 
 Los escenarios 101 a 103 se enfocan en la creación de un _post_ con diferentes tipos de datos inválidos en la sección _Settings_. Cada escenario genera un diferente mensaje de error, por lo tanto se consideran escenarios independientes y únicos.
 
-### Escenario 101:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 101: Crear un post con fecha inválida
+- **Descripción**: Crear un post donde la fecha tiene un formato inválido como _zzzzzz_ en vez de _2023-11-26_, por ejemplo. 
+- **Funcionalidades involucradas**: Crear un post, validación de formato de fecha.
 
-### Escenario 102:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 102: Crear un post con una hora inválida 
+- **Descripción**: Crear un post donde la hora tiene un formato inválido como _zzzzzz_ en vez de _07:45_, por ejemplo. 
+- **Funcionalidades involucradas**: Crear un post, validación de formato de hora.
 
-### Escenario 103:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 103: Crear un post con un excerpt inválido
+- **Descripción**: Crear un post donde el excerpt excede el límite máximo de caracteres que es 300.
+- **Funcionalidades involucradas**: Crear un post, validación de excerpt.
 
 Los escenarios 104 a 106 se enfocan en la creación de una página (_page_) con diferentes tipos de datos inválidos en la sección _Settings_. Cada escenario genera un diferente mensaje de error, por lo tanto se consideran escenarios independientes y únicos. Aunque los settings son similares para los posts y las páginas, la creación de post y la creación de una página son funcionalidades diferentes por lo tanto estos escenarios son diferentes.
 
-### Escenario 104:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 104: Crear una página con fecha inválida
+- **Descripción**: Crear una página donde la fecha tiene un formato inválido como _zzzzzz_ en vez de _2023-11-26_, por ejemplo. 
+- **Funcionalidades involucradas**: Crear una página, validación de formato de fecha.
 
-### Escenario 105:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 105: Crear una página con una hora inválida 
+- **Descripción**: Crear una página donde la hora tiene un formato inválido como _zzzzzz_ en vez de _07:45_, por ejemplo. 
+- **Funcionalidades involucradas**: Crear una página, validación de formato de hora.
 
-### Escenario 106:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 106: Crear una página con un excerpt inválido
+- **Descripción**: Crear una página donde el excerpt excede el límite máximo de caracteres que es 300.
+- **Funcionalidades involucradas**: Crear una página, validación de excerpt. 
 
 Los escenarios 107 a 110 se enfocan en validar la visualización de los diferentes mensajes de error cuando se intenta agregar un post con datos inválidos en sus diferentes campos. Cada escenario genera un diferente mensaje de error, por lo tanto se consideran escenarios independientes y únicos.
 
