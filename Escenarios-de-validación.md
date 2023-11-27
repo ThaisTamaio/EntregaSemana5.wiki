@@ -386,21 +386,21 @@ Los escenarios 89 a 93 se enfocan en validar la visualización de los diferentes
 
 Los escenarios 94 a 97 se enfocan en validar la visualización de los diferentes mensajes de error cuando se intenta agregar un post con datos inválidos en sus diferentes campos. Cada escenario genera un diferente mensaje de error, por lo tanto se consideran escenarios independientes y únicos.
 
-### Escenario 94: 
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 94: Crear un post probando el límite máximo de caracteres en el título
+- **Descripción**: Se intenta crear un post probando el límite máximo de caracteres en el título que corresponde a 255 caracteres.
+- **Funcionalidades involucradas**: Crear post, validación de título por límite de caracteres
 
-### Escenario 95:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 95: Crear un post probando el límite mínimo de caracteres en el contenido
+- **Descripción**: Se intenta crear un post probando el límite máximo de caracteres en el contenido que corresponde a 0 caracteres.
+- **Funcionalidades involucradas**: Crear post, validación de contenido por límite de caracteres
 
-### Escenario 96:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 96: Crear un post probando el límite mínimo de caracteres en el título
+- **Descripción**: Se intenta crear un post probando el límite máximo de caracteres en el título que corresponde a 0 caracteres.
+- **Funcionalidades involucradas**: Crear post, validación de título por límite de caracteres
 
-### Escenario 97:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 97: Crear un post probando el límite máximo de caracteres en el contenido
+- **Descripción**: Se intenta crear un post probando el límite máximo de caracteres en el contenido que corresponde a 5630 caracteres.
+- **Funcionalidades involucradas**: Crear post, validación de contenido por límite de caracteres
 
 Los escenarios 98 a 100 se enfocan en validar el comportamiento de la aplicación cuando se intenta agregar un post probando los límites de caracteres en los campos de título y contenido. Cada escenario prueba una sección diferente de la creación de un post, utilizando diferentes tipos de datos inválidos. Por esto se consideran escenarios diferentes.
 
@@ -444,7 +444,7 @@ Los escenarios 104 a 106 se enfocan en la creación de una página (_page_) con 
 - **Descripción**: Crear una página donde el excerpt excede el límite máximo de caracteres que es 300.
 - **Funcionalidades involucradas**: Crear una página, validación de excerpt. 
 
-Los escenarios 107 a 110 se enfocan en validar la visualización de los diferentes mensajes de error cuando se intenta agregar un post con datos inválidos en sus diferentes campos. Cada escenario genera un diferente mensaje de error, por lo tanto se consideran escenarios independientes y únicos.
+Los escenarios 107 a 109 se enfocan en validar la visualización de los diferentes mensajes de error cuando se intenta agregar un post con datos inválidos en sus diferentes campos. Cada escenario genera un diferente mensaje de error, por lo tanto se consideran escenarios independientes y únicos.
 
 ### Escenario 107:
 - **Descripción**: 
@@ -460,21 +460,21 @@ Los escenarios 107 a 110 se enfocan en validar la visualización de los diferent
 
 Los escenarios 110 a 113 se enfocan en validar el comportamiento de la aplicación cuando se intenta agregar una página probando los límites de caracteres en los campos de título y contenido. Cada escenario prueba una sección diferente de la creación de un página, utilizando diferentes tipos de datos inválidos. Por esto se consideran escenarios diferentes.
 
-### Escenario 110:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 110: Crear una página probando el límite máximo de caracteres en el título
+- **Descripción**: Se intenta crear una página probando el límite máximo de caracteres en el título que corresponde a 255 caracteres.
+- **Funcionalidades involucradas**: Crear página, validación de título por límite de caracteres
 
-### Escenario 111:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 111: Crear una página probando el límite mínimo de caracteres en el contenido
+- **Descripción**: Se intenta crear una página probando el límite máximo de caracteres en el contenido que corresponde a 0 caracteres.
+- **Funcionalidades involucradas**: Crear página, validación de contenido por límite de caracteres
 
-### Escenario 112:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 112: Crear una página probando el límite mínimo de caracteres en el título
+- **Descripción**: Se intenta crear una página probando el límite máximo de caracteres en el título que corresponde a 0 caracteres.
+- **Funcionalidades involucradas**: Crear página, validación de título por límite de caracteres
 
-### Escenario 113:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 113: Crear una página probando el límite máximo de caracteres en el contenido
+- **Descripción**: Se intenta crear una página probando el límite máximo de caracteres en el contenido que corresponde a 5630 caracteres.
+- **Funcionalidades involucradas**: Crear página, validación de contenido por límite de caracteres 
 
 ## Escenarios con generación dinámica de datos (API - Mockaroo) - Kraken
 
