@@ -38,11 +38,15 @@ Construir un conjunto de datos para alimentar pruebas automatizadas con Kraken, 
 ### Enfoque en Validación de Funcionalidad y Usabilidad
 
 - Pruebas centradas en flujos críticos del usuario.
-- Uso de pool de datos online y (pseudo) aleatorio dinámico.
+- Uso de datos generados en tiempo real durante la ejecución de la prueba (Online).
 
-### Escenario Aleatorio con Faker
+### Escenario Online con Generación de Datos en el Momento del Test
 
-- Generación de contenido único para posts y páginas.
-- Simulación de comportamiento del usuario con datos diversos.
-- Pruebas de límites y casos extremos.
-- Cobertura amplia de casos de uso y detección de problemas ocultos.
+#### Implementación en Cypress para Ghost
+
+- **Generación de Datos Dinámica:** A diferencia de Kraken, en Cypress generamos datos en el momento de la ejecución de las pruebas, asegurando un enfoque más dinámico y adaptable a diferentes situaciones.
+- **Validación de Funcionalidades Clave:** Centrándonos en aspectos esenciales de la plataforma como la creación de contenido, la gestión de usuarios y la personalización de ajustes.
+- **Simulación de Diversos Comportamientos de Usuario:** Empleamos datos generados al instante para simular múltiples formas de interacción de los usuarios con la plataforma.
+- **Pruebas de Resiliencia y Adaptabilidad:** Evaluamos cómo Ghost maneja entradas inesperadas o desafiantes, incluyendo datos de prueba variados y complejos generados en el momento.
+
+La aplicación de estas estrategias en Cypress proporciona una cobertura de pruebas completa y efectiva, permitiendo evaluar el rendimiento y la funcionalidad de Ghost en un entorno dinámico y cambiante.
