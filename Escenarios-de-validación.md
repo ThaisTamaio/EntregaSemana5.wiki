@@ -501,8 +501,8 @@ Los escenarios 110 a 113 se enfocan en validar el comportamiento de la aplicaci�
 
 ### Escenario 119: Invitar un nuevo usuario de staff
 - **Descripción**: Se quiere invitar un nuevo usuario de staff a través de los settings globales
-- **Funcionalidades involucradas**: 
+- **Funcionalidades involucradas**: Abrir Settings globales, Enviar invitación a nuevo usuario
 
-### Escenario 120:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 120: Invitar un nuevo usuario de staff con email inválido
+- **Descripción**: Se quiere invitar un nuevo usuario de staff a través de los settings globales, no obstante el email será inválido
+- **Funcionalidades involucradas**: Abrir Settings globales, Enviar invitación a nuevo usuario
