@@ -476,32 +476,31 @@ Los escenarios 110 a 113 se enfocan en validar el comportamiento de la aplicaci�
 - **Descripción**: Se intenta crear una página probando el límite máximo de caracteres en el contenido que corresponde a 5630 caracteres.
 - **Funcionalidades involucradas**: Crear página, validación de contenido por límite de caracteres 
 
+### Escenario 114: Abrir el System Event Log de la aplicación
+- **Descripción**: Se intenta abrir el System Event Log de la aplicación desde los Settings globales para determinar qué tipos de cambios se han hecho.
+- **Funcionalidades involucradas**: Abrir Settings globales, Visualizar System Event Log
+
+### Escenario 115: Buscar opción de exportar todo el contenido de Ghost
+- **Descripción**: Se quiere verificar que exista y se pueda interactuar con el botón de exportar todo el contenido de Ghost a través de los Settings globales.
+- **Funcionalidades involucradas**: Abrir Settings globales, Exportar contenido
+
+### Escenario 116: Buscar opción de exportar datos de analítica
+- **Descripción**: Se quiere verificar que exista y se pueda interactuar con el botón de exportar los datos recolectados de los miembros.
+- **Funcionalidades involucradas**: Abrir Settings globales, Exportar analítica
+
+### Escenario 117: Cambiar el idioma de publicaciones
+- **Descripción**: Se quiere cambiar el idioma utilizado en _Ghost_.
+- **Funcionalidades involucradas**: Abrir Settings globales, Cambiar Idioma
+
+### Escenario 118: Cambiar la descripción de la aplicación
+- **Descripción**: Se quiere cambiar la descripción de la aplicación procurando utilizar palabras muy largas.
+- **Funcionalidades involucradas**: Abrir Settings globales, Cambiar descripción de aplicación
+
+
 ## Escenarios con generación dinámica de datos (API - Mockaroo) - Kraken
 
-Escenarios por definir...
-
-### Escenario 114:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
-
-### Escenario 115:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
-
-### Escenario 116:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
-
-### Escenario 117:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
-
-### Escenario 118:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
-
-### Escenario 119:
-- **Descripción**: 
+### Escenario 119: Invitar un nuevo usuario de staff
+- **Descripción**: Se quiere invitar un nuevo usuario de staff a través de los settings globales
 - **Funcionalidades involucradas**: 
 
 ### Escenario 120:
