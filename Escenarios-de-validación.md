@@ -238,8 +238,8 @@
 - **Descripción**: Intentar crear una página estática cuyo contenido exceda los límites establecidos por el sistema.
 - **Funcionalidades involucradas**: Creación de página estática, Validación de longitud de contenido.
 
-### Escenario 60: Editar Miembro y Asignarle Información de Contacto Inválida
-- **Descripción**: Cambiar la información de contacto de un miembro a un formato inválido.
+### Escenario 60: Crear un Miembro con un Note muy Largo
+- **Descripción**: Agregar una nota a un nuevo miembro, la cual esté cercana la valor máximo (500 caracteres).
 - **Funcionalidades involucradas**: Edición de miembro, Validación de información de contacto.
 
 ## Escenarios con generación de datos aleatorios (faker.js) - Kraken
