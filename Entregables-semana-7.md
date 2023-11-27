@@ -1,1 +1,2 @@
 * [Escenarios de validación](https://github.com/ThaisTamaio/EntregaSemana5/wiki/Escenarios-de-validación)
+* [Descripción de estrategias de datos usadas](https://github.com/ThaisTamaio/EntregaSemana5/wiki/Descripción-de-estrategias-de-datos-usadas)
