@@ -404,17 +404,17 @@ Los escenarios 94 a 97 se enfocan en validar la visualización de los diferentes
 
 Los escenarios 98 a 100 se enfocan en validar el comportamiento de la aplicación cuando se intenta agregar un post probando los límites de caracteres en los campos de título y contenido. Cada escenario prueba una sección diferente de la creación de un post, utilizando diferentes tipos de datos inválidos. Por esto se consideran escenarios diferentes.
 
-### Escenario 98:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 98: Crear un post con título y contenido vacíos
+- **Descripción**: Se intenta crear un post que no contenga ningún tipo de información o caracter en su título y contenido.
+- **Funcionalidades involucradas**: Crear post, validación de contenido de post.
 
-### Escenario 99:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 99: Crear un post con un título que excede el límite máximo de caracteres
+- **Descripción**: Se intenta crear un post cuyo título exceda el máximo de caracteres permitidos que son 255 caracteres.
+- **Funcionalidades involucradas**: Crear post, validación de título por límite de caracteres.
 
-### Escenario 100:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 100: Crear un post con caracteres especiales como título
+- **Descripción**: Se intenta crear un post con caracteres especiales tales como _#$@!_ actuando de título.
+- **Funcionalidades involucradas**: Crear post, validación de título por caracteres permitidos.
 
 Los escenarios 101 a 103 se enfocan en la creación de un _post_ con diferentes tipos de datos inválidos en la sección _Settings_. Cada escenario genera un diferente mensaje de error, por lo tanto se consideran escenarios independientes y únicos.
 
@@ -446,17 +446,17 @@ Los escenarios 104 a 106 se enfocan en la creación de una página (_page_) con 
 
 Los escenarios 107 a 109 se enfocan en validar la visualización de los diferentes mensajes de error cuando se intenta agregar un post con datos inválidos en sus diferentes campos. Cada escenario genera un diferente mensaje de error, por lo tanto se consideran escenarios independientes y únicos.
 
-### Escenario 107:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 107: Crear una página con título y contenido vacíos
+- **Descripción**: Se intenta crear un post que no contenga ningún tipo de información o caracter en su título y contenido.
+- **Funcionalidades involucradas**: Crear post, validación de contenido de post.
 
-### Escenario 108:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 108: Crear una página con un título que excede el límite máximo de caracteres
+- **Descripción**: Se intenta crear un post cuyo título exceda el máximo de caracteres permitidos que son 255 caracteres.
+- **Funcionalidades involucradas**: Crear post, validación de título por límite de caracteres.
 
-### Escenario 109:
-- **Descripción**: 
-- **Funcionalidades involucradas**: 
+### Escenario 109: Crear un post con caracteres especiales como título
+- **Descripción**: Se intenta crear un post con caracteres especiales tales como _#$@!_ actuando de título.
+- **Funcionalidades involucradas**: Crear post, validación de título por caracteres permitidos.
 
 Los escenarios 110 a 113 se enfocan en validar el comportamiento de la aplicación cuando se intenta agregar una página probando los límites de caracteres en los campos de título y contenido. Cada escenario prueba una sección diferente de la creación de un página, utilizando diferentes tipos de datos inválidos. Por esto se consideran escenarios diferentes.
 
