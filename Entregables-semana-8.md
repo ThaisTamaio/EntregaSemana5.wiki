@@ -1,1 +1,1 @@
-:)
+* [Resultados pruebas manuales](https://github.com/ThaisTamaio/EntregaSemana5/wiki/Resultados-pruebas-manuales)
